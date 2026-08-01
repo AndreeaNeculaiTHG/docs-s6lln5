@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-d1sel9.freesite.biz/sitemap.xml
